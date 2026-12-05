@@ -1,0 +1,243 @@
+<data><item id="language_code"><t>tr</t></item>
+<item id="language_name"><t>TÜRKÇE</t></item>
+<item id="language_author"><t>Volkan and Amiga</t></item>
+<item id="wrap_hyphen"><t>-</t></item>
+<item id="created_by"><t>Lucas Pope tarafından hazırlandı</t></item>
+<item id="papers_please"><t>Evraklar, lütfen.</t></item>
+<item id="protocol_violated"><t>Protokol ihlal edildi.</t></item>
+<item id="unauth_confiscation"><t>Yetkisiz pasaport alıkoyma</t></item>
+<item id="missing_reason"><t>Ret gerekçesi belirtilmedi</t></item>
+<item id="citation_warning"><t>UYARI VERİLDİ - CEZA YOK</t></item>
+<item id="citation_lastwarning"><t>SON UYARI - CEZA YOK</t></item>
+<item id="citation_penalty"><t>CEZA KESİLDİ - $0 KREDİ</t></item>
+<item id="border_next"><t>SONRAKİ!</t></item>
+<item id="border_bomber"><t>KOLECHIA İÇİN!</t></item>
+<item id="border_comeback"><t>YARIN SABAH 6'DA GERİ GEL</t></item>
+<item id="border_announce0"><t>GİRİŞ GARANTİ DEĞİLDİR</t></item>
+<item id="border_announce1"><t>BELGELERİNİZİ HAZIR BULUNDURUN</t></item>
+<item id="border_announce2"><t>ARSTOTZKA'YA HOŞ GELDİNİZ</t></item>
+<item id="border_guardout"><t>DIŞARI!</t></item>
+<item id="border_elisa"><t>ELISA!</t></item>
+<item id="family_son_budget"><t>OĞUL</t></item>
+<item id="family_wife_budget"><t>EŞ</t></item>
+<item id="family_niece_budget"><t>YEĞEN</t></item>
+<item id="family_uncle_budget"><t>AMCA</t></item>
+<item id="family_mil_budget"><t>KAYINVALİDE</t></item>
+<item id="family_son_status"><t>Oğul</t></item>
+<item id="family_wife_status"><t>Eş</t></item>
+<item id="family_niece_status"><t>Yeğen</t></item>
+<item id="family_uncle_status"><t>Amca</t></item>
+<item id="family_mil_status"><t>Kayınvalide</t></item>
+<item id="family_son_message"><t>oğul</t></item>
+<item id="family_wife_message"><t>eş</t></item>
+<item id="family_niece_message"><t>yeğen</t></item>
+<item id="family_uncle_message"><t>amca</t></item>
+<item id="family_mil_message"><t>kayınvalide</t></item>
+<item id="night_endof"><t>GÜN</t></item>
+<item id="night_day"><t>$0 SONU</t></item>
+<item id="family_verysick_1"><t>İlaç olmazsa $0 ölecek.</t></item>
+<item id="family_verysick_many"><t>Çok hasta aile üyeleri ilaç olmazsa ölecek.</t></item>
+<item id="family_sick_1"><t>$0 hasta ve ilaca ihtiyacı var.</t></item>
+<item id="family_sick_many"><t>Ailenin ilaca ihtiyacı var.</t></item>
+<item id="family_died_1"><t>$0 öldü.</t></item>
+<item id="family_died_2"><t>$0 ve $1 öldü.</t></item>
+<item id="family_died_3"><t>$0, $1 ve $2 öldü.</t></item>
+<item id="family_died_4"><t>$0, $1, $2 ve $3 öldü.</t></item>
+<item id="family_died_5"><t>$0, $1, $2, $3 ve $4 öldü.</t></item>
+<item id="family_escape_with_0"><t>Her şeyi geride bırakıyorsun.</t></item>
+<item id="family_escape_with_1"><t>$0'ı yanına alıp Obristan'a gidiyorsun.</t></item>
+<item id="family_escape_with_2"><t>$0 ve $1'i yanına alıp Obristan'a gidiyorsun.</t></item>
+<item id="family_escape_with_3"><t>$0, $1 ve $2'yi yanına alıp Obristan'a gidiyorsun.</t></item>
+<item id="family_escape_with_4"><t>$0, $1, $2 ve $3'ü yanına alıp Obristan'a gidiyorsun.</t></item>
+<item id="family_escape_with_5"><t>$0, $1, $2, $3 ve $4'ü yanına alıp Obristan'a gidiyorsun.</t></item>
+<item id="family_escape_without_1"><t>$0 Nirsk'e dönmek için hazırlanıyor.</t></item>
+<item id="family_escape_without_2"><t>$0 ve $1 Nirsk'e dönmek için hazırlanıyor.</t></item>
+<item id="family_escape_without_3"><t>$0, $1 ve $2 Nirsk'e dönmek için hazırlanıyor.</t></item>
+<item id="family_escape_without_4"><t>$0, $1, $2 ve $3 Nirsk'e dönmek için hazırlanıyor.</t></item>
+<item id="family_escape_without_5"><t>$0, $1, $2, $3 ve $4 Nirsk'e dönmek için hazırlanıyor.</t></item>
+<item id="family_flee_final_0"><t>Obristan Her Şeyden Önce Gelir</t></item>
+<item id="family_flee_final_1"><t>$0'ın güvende olup olmadığı bilinmiyor.</t></item>
+<item id="family_flee_final_2"><t>$0 ve $1'in güvende olup olmadığı bilinmiyor.</t></item>
+<item id="family_flee_final_3"><t>$0, $1 ve $2'nin güvende olup olmadığı bilinmiyor.</t></item>
+<item id="family_flee_final_4"><t>$0, $1, $2 ve $3'ün güvende olup olmadığı bilinmiyor.</t></item>
+<item id="family_flee_final_5"><t>$0, $1, $2, $3 ve $4'ün güvende olup olmadığı bilinmiyor.</t></item>
+<item id="budget_savings"><t>BİRİKİM</t></item>
+<item id="budget_salary"><t>MAAŞ ($0)</t></item>
+<item id="budget_penalties"><t>CEZALAR ($0)</t></item>
+<item id="budget_bribes"><t>RÜŞVETLER</t></item>
+<item id="budget_rent"><t>KİRA</t></item>
+<item id="budget_food"><t>YİYECEK</t></item>
+<item id="budget_heat"><t>ISINMA</t></item>
+<item id="budget_medicine"><t>İLAÇ ($0)</t></item>
+<item id="budget_sleep"><t>UYU</t></item>
+<item id="budget_escape"><t>KAÇIŞ</t></item>
+<item id="menu_back"><t>GERİ</t></item>
+<item id="confirm_ok"><t>TAMAM</t></item>
+<item id="confirm_cancel"><t>İPTAL</t></item>
+<item id="menu_mainmenu"><t>ANA MENÜ</t></item>
+<item id="menu_resume"><t>DEVAM ET</t></item>
+<item id="menu_quit"><t>ÇIK</t></item>
+<item id="menu_done"><t>BİTTİ</t></item>
+<item id="menu_story"><t>HİKÂYE</t></item>
+<item id="menu_endless"><t>SONSUZ</t></item>
+<item id="menu_play"><t>OYNA</t></item>
+<item id="menu_fullscreen"><t>Tam Ekran</t></item>
+<item id="menu_nudity"><t>Çıplaklık</t></item>
+<item id="menu_easy"><t>Kolay Mod</t></item>
+<item id="menu_music"><t>Müzik</t></item>
+<item id="menu_sound"><t>Ses</t></item>
+<item id="menu_dateformat"><t>Tarih Biçimi</t></item>
+<item id="menu_language"><t>Dil</t></item>
+<item id="menu_easytip"><t>Günde +20 kredi</t></item>
+<item id="menu_stats"><t>İSTATİSTİKLER</t></item>
+<item id="menu_next"><t>SONRAKİ</t></item>
+<item id="menu_walktowork"><t>İŞE YÜRÜYEREK GİT</t></item>
+<item id="menu_paused"><t>DURAKLATILDI</t></item>
+<item id="menu_settings"><t>AYARLAR</t></item>
+<item id="menu_credits"><t>YAPIMCILAR</t></item>
+<item id="menu_checkforupdates"><t>GÜNCELLEMELERİ DENETLE</t></item>
+<item id="stats_text"><t>Oynanan süre: $time
+İşlenen yolcu: $processed
+Onaylanan: $approved
+Reddedilen: $denied
+Gözaltına alınan: $detained
+Alınan ceza: $citations
+Basılan mühür: $stamps
+$endtotal son arasından $endnum. son</t></item>
+<item id="steam_noinit"><t>STEAM BAĞLANTISI BAŞARISIZ
+
+Sorun devam ederse Steam istemcisini yeniden kurun.</t></item>
+<item id="steam_restartfailed"><t>STEAM YENİDEN BAŞLATMA BAŞARISIZ
+
+Sorun devam ederse Steam istemcisini yeniden kurun.</t></item>
+<item id="steam_noconnect"><t>STEAM BAĞLANTISI BAŞARISIZ
+
+Oyun, Steam istemcisi üzerinden yeniden başlatılmaya çalışılacak.</t></item>
+<item id="steam_restart"><t>YENİDEN BAŞLAT</t></item>
+<item id="load_title"><t>Devam etmek için bir gün seçin veya yeni oyun başlatın</t></item>
+<item id="load_confirm_delete_single"><t>$0. gün kaydı silinsin mi?
+
+Geri dönüşü yok.</t></item>
+<item id="load_confirm_delete_multi"><t>$0. günden $1. güne kadarki kayıt dalı silinsin mi?
+
+Geri dönüşü yok.</t></item>
+<item id="load_delete"><t>SİL</t></item>
+<item id="load_confirm_full"><t>Kayıt yolları dolu.
+
+En sağdaki bir kayıttan devam edin veya bir kayıt dalını silerek yol boşaltın.</t></item>
+<item id="load_summary"><t>$day. gün
+"$news"
+
+$savings kredi, $family aile üyesi,
+$tokens jeton, daire $apt</t></item>
+<item id="load_continue"><t>DEVAM ET</t></item>
+<item id="emotion_happy"><t>MUTLU</t></item>
+<item id="emotion_ok"><t>İYİ</t></item>
+<item id="emotion_sad"><t>ÜZGÜN</t></item>
+<item id="emotion_cold"><t>ÜŞÜYOR</t></item>
+<item id="emotion_sick"><t>HASTA</t></item>
+<item id="emotion_verysick"><t>ÇOK HASTA</t></item>
+<item id="emotion_dead"><t>ÖLÜ</t></item>
+<item id="emotion_hungry"><t>AÇ</t></item>
+<item id="load_latest"><t>EN SON</t></item>
+<item id="entry_approved"><t>GİRİŞ İZNİ VERİLDİ</t></item>
+<item id="entry_denied"><t>GİRİŞ REDDEDİLDİ</t></item>
+<item id="stamp_approved"><t>ONAYLANDI</t></item>
+<item id="stamp_denied"><t>REDDEDİLDİ</t></item>
+<item id="stamp_reason"><t>GEREKÇE</t></item>
+<item id="booth_dragdocs"><t>BELGELERİ BURAYA SÜRÜKLEYİN</t></item>
+<item id="booth_highlight"><t>TUTARSIZLIKLARI VURGULAYIN</t></item>
+<item id="booth_discrepancy"><t>TUTARSIZLIK
+TESPİT EDİLDİ</t></item>
+<item id="booth_interrogate"><t>SORGULA</t></item>
+<item id="booth_matching"><t>EŞLEŞEN
+VERİ</t></item>
+<item id="booth_nocorrelation"><t>BAĞLANTI
+YOK</t></item>
+<item id="booth_cleared"><t>TUTARSIZLIK
+GİDERİLDİ</t></item>
+<item id="env_clearforentry"><t>Başvuran giriş için uygun</t></item>
+<item id="env_lettermale"><t>E</t></item>
+<item id="env_letterfemale"><t>K</t></item>
+<item id="env_noalias"><t>Bilinen takma ad yok</t></item>
+<item id="env_typochars"><t>aeiou,iuy,pgq,lj,ck,bh</t></item>
+<item id="endless_complete"><t>$style
+$course
+
+$time
+$score Puan</t></item>
+<item id="endless_ranked"><t>#$0. Sıra</t></item>
+<item id="endless_unlock"><t>Sonsuz modu açmak için hikâye modunu işinizi kaybetmeden tamamlayın</t></item>
+<item id="endless_wrongcode"><t>Ü Z G Ü N Ü Z</t></item>
+<item id="date_verbose"><t>$day $month $year</t></item>
+<item id="month_1"><t>Ocak</t></item>
+<item id="month_2"><t>Şubat</t></item>
+<item id="month_3"><t>Mart</t></item>
+<item id="month_4"><t>Nisan</t></item>
+<item id="month_5"><t>Mayıs</t></item>
+<item id="month_6"><t>Haziran</t></item>
+<item id="month_7"><t>Temmuz</t></item>
+<item id="month_8"><t>Ağustos</t></item>
+<item id="month_9"><t>Eylül</t></item>
+<item id="month_10"><t>Ekim</t></item>
+<item id="month_11"><t>Kasım</t></item>
+<item id="month_12"><t>Aralık</t></item>
+<item id="day_1"><t>1.</t></item>
+<item id="day_2"><t>2.</t></item>
+<item id="day_3"><t>3.</t></item>
+<item id="day_4"><t>4.</t></item>
+<item id="day_5"><t>5.</t></item>
+<item id="day_6"><t>6.</t></item>
+<item id="day_7"><t>7.</t></item>
+<item id="day_8"><t>8.</t></item>
+<item id="day_9"><t>9.</t></item>
+<item id="day_10"><t>10.</t></item>
+<item id="day_11"><t>11.</t></item>
+<item id="day_12"><t>12.</t></item>
+<item id="day_13"><t>13.</t></item>
+<item id="day_14"><t>14.</t></item>
+<item id="day_15"><t>15.</t></item>
+<item id="day_16"><t>16.</t></item>
+<item id="day_17"><t>17.</t></item>
+<item id="day_18"><t>18.</t></item>
+<item id="day_19"><t>19.</t></item>
+<item id="day_20"><t>20.</t></item>
+<item id="day_21"><t>21.</t></item>
+<item id="day_22"><t>22.</t></item>
+<item id="day_23"><t>23.</t></item>
+<item id="day_24"><t>24.</t></item>
+<item id="day_25"><t>25.</t></item>
+<item id="day_26"><t>26.</t></item>
+<item id="day_27"><t>27.</t></item>
+<item id="day_28"><t>28.</t></item>
+<item id="day_29"><t>29.</t></item>
+<item id="day_30"><t>30.</t></item>
+<item id="day_31"><t>31.</t></item>
+<item id="bulletin_default"><t>Arstotzka
+Kabul Bakanlığı
+Resmî Bülten
+
+Müfettiş,
+
+$content
+
+Arstotzka'ya şan olsun.</t></item>
+<item id="bulletin_notice"><t>Arstotzka
+Kabul Bakanlığı
+Resmî Bülten
+
+DUYURU:
+
+$content
+
+Arstotzka'ya şan olsun.</t></item>
+<item id="bulletin_endless"><t>Arstotzka
+Kabul Bakanlığı
+Resmî Bülten
+
+$style
+
+$course
+
+Arstotzka'ya şan olsun.</t></item>
+</data>
